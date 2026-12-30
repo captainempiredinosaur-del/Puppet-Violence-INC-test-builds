@@ -8,8 +8,8 @@
 
 <table>
 <tr>
-<td width="50%"><a href="headshot.mp4"><img src="headshot.webp" alt="A puppet's head bursts into stuffing"></a></td>
-<td width="50%"><a href="stuffing.mp4"><img src="stuffing.webp" alt="Stuffing being pulled out of a puppet by hand"></a></td>
+<td width="50%"><a href="https://cdn.jsdelivr.net/gh/captainempiredinosaur-del/Puppet-Violence-INC-test-builds@main/headshot.mp4"><img src="headshot.webp" alt="A puppet's head bursts into stuffing"></a></td>
+<td width="50%"><a href="https://cdn.jsdelivr.net/gh/captainempiredinosaur-del/Puppet-Violence-INC-test-builds@main/stuffing.mp4"><img src="stuffing.webp" alt="Stuffing being pulled out of a puppet by hand"></a></td>
 </tr>
 </table>
 
